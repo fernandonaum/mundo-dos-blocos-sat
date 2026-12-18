@@ -1,4 +1,4 @@
-# TrabalhoIA_MundoBloclos_equipe_5
+# Mundo dos Blocos Sat
 
 Fundamentos de Inteligência Artificial: Mundo dos Blocos de tamanho variável via SAT solver (Prof. Edjard Mota).
 Prazo: 02/10/2026.
